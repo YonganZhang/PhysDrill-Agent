@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+output/
+private/
+runs/
+data/mseel/
+*.log
+.DS_Store

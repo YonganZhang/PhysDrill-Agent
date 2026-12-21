@@ -1,0 +1,226 @@
+{
+  "16B": {
+    "split": {
+      "train": [
+        "16A",
+        "56"
+      ],
+      "validation": [
+        "78B"
+      ],
+      "blind": [
+        "16B"
+      ]
+    },
+    "config": 1,
+    "options": [
+      {
+        "gate": false,
+        "weight_decay": 0.005
+      },
+      {
+        "gate": true,
+        "weight_decay": 0.001
+      }
+    ],
+    "criteria": [
+      1.9819933173483468,
+      1.9792426976703101
+    ],
+    "dev": {
+      "16A": "f22cc08184a3e3d8295888ce9088e15427af192b42adaeeb62033fab07f1acd6",
+      "56": "0a7ba1b59ba371749b1fe6f745f0356cbee0da06d8d616fcb8b17ac48b498fc6",
+      "78B": "36e1ad29614ac732d42e21afa1810b9879dfc9e1710c7cf7dc8522cf841e457e"
+    },
+    "choice": "8d1697884a7ed225a218a97672c0875e313361972eba60d11e4e6e2ccb330d54",
+    "neural": "c05c6bf56597669b56e29b3271435be2a385183c2b6da780dd50382621412d45",
+    "code": "beb35da68160868279c27a8868d4ba0edef498f1c9d55592f63f3f3bb9a2918b",
+    "trainer": "3fc49b99a210c7c600cea1caceba02e86b0aaafb9a81347c328c103863d23074"
+  },
+  "well1": {
+    "split": {
+      "train": [
+        "well2_train"
+      ],
+      "validation": [
+        "well2_val"
+      ],
+      "blind": [
+        "well1"
+      ]
+    },
+    "config": 0,
+    "options": [
+      {
+        "gate": false,
+        "weight_decay": 0.005
+      },
+      {
+        "gate": true,
+        "weight_decay": 0.001
+      }
+    ],
+    "criteria": [
+      2.054420767093138,
+      2.124287423282393
+    ],
+    "dev": {
+      "well2_train": "633da01a4dd065f66cdfe59c9c8cd513462d7c524f4dcd97e46f750bc8bb6880",
+      "well2_val": "b6ae7253135d44a2fc9406a7de8dac4ce396229d5c1ca9ff8cfb69b6faf7820c"
+    },
+    "choice": "fe2bd5c1be036f8da31e8d7e4a69bf43a31c30723573658a799f9c1e7aa38250",
+    "neural": "2789735549ad02cc60d57cd00518ed246fbe7236a9303ed91fd6290f01cf4269",
+    "code": "beb35da68160868279c27a8868d4ba0edef498f1c9d55592f63f3f3bb9a2918b",
+    "trainer": "3fc49b99a210c7c600cea1caceba02e86b0aaafb9a81347c328c103863d23074"
+  },
+  "well2": {
+    "split": {
+      "train": [
+        "well1_train"
+      ],
+      "validation": [
+        "well1_val"
+      ],
+      "blind": [
+        "well2"
+      ]
+    },
+    "config": 0,
+    "options": [
+      {
+        "gate": false,
+        "weight_decay": 0.005
+      },
+      {
+        "gate": true,
+        "weight_decay": 0.001
+      }
+    ],
+    "criteria": [
+      2.1183719841860325,
+      2.1272867141182035
+    ],
+    "dev": {
+      "well1_train": "a30f0161de38c6b52d21175568cbfe54f00dd518c0d6f405df8f13b9ac86499d",
+      "well1_val": "a821debb90eaf80c99c4ec6b77000041703a8706cbf35e1d235e1ee03d7f3b1d"
+    },
+    "choice": "986d6314f2f7a69a900dec4058f053b1d5c54030e651f58a6bce438048b456b4",
+    "neural": "dd2b793070ce46e43a0e9eb9072242ba8661e95dd4ba6402c122f720cabb81c7",
+    "code": "beb35da68160868279c27a8868d4ba0edef498f1c9d55592f63f3f3bb9a2918b",
+    "trainer": "3fc49b99a210c7c600cea1caceba02e86b0aaafb9a81347c328c103863d23074"
+  },
+  "16A": {
+    "split": {
+      "train": [
+        "56",
+        "78B"
+      ],
+      "validation": [
+        "16B"
+      ],
+      "blind": [
+        "16A"
+      ]
+    },
+    "config": 0,
+    "options": [
+      {
+        "gate": false,
+        "weight_decay": 0.005
+      },
+      {
+        "gate": true,
+        "weight_decay": 0.001
+      }
+    ],
+    "criteria": [
+      1.9016873202993183,
+      2.007275712633476
+    ],
+    "dev": {
+      "56": "0a7ba1b59ba371749b1fe6f745f0356cbee0da06d8d616fcb8b17ac48b498fc6",
+      "78B": "36e1ad29614ac732d42e21afa1810b9879dfc9e1710c7cf7dc8522cf841e457e",
+      "16B": "dbe9ad4207e08b27708993bda89227cc3b6ac1e81173d96084d3d70cda619b7b"
+    },
+    "choice": "ea3a3980828eaea0f0562c078a3bb234fa2a8b2b416e3652d906e955fb9b6289",
+    "neural": "0eab1cc6e1d58cc25121cfa841c3fb0e83484b298b02cdc56152cbbfc5e42cb1",
+    "code": "beb35da68160868279c27a8868d4ba0edef498f1c9d55592f63f3f3bb9a2918b",
+    "trainer": "3fc49b99a210c7c600cea1caceba02e86b0aaafb9a81347c328c103863d23074"
+  },
+  "56": {
+    "split": {
+      "train": [
+        "78B",
+        "16B"
+      ],
+      "validation": [
+        "16A"
+      ],
+      "blind": [
+        "56"
+      ]
+    },
+    "config": 0,
+    "options": [
+      {
+        "gate": false,
+        "weight_decay": 0.005
+      },
+      {
+        "gate": true,
+        "weight_decay": 0.001
+      }
+    ],
+    "criteria": [
+      2.437817798823515,
+      9.762600288352639
+    ],
+    "dev": {
+      "78B": "36e1ad29614ac732d42e21afa1810b9879dfc9e1710c7cf7dc8522cf841e457e",
+      "16B": "dbe9ad4207e08b27708993bda89227cc3b6ac1e81173d96084d3d70cda619b7b",
+      "16A": "f22cc08184a3e3d8295888ce9088e15427af192b42adaeeb62033fab07f1acd6"
+    },
+    "choice": "0a717ede28e43118626f9ecf587aa923bf4911aa09f4f3fc8aa8c55322bddfcd",
+    "neural": "6b34fde4d487de977ab2a05e35c6d943f24882116a5890f2b6a5ee7244d76735",
+    "code": "beb35da68160868279c27a8868d4ba0edef498f1c9d55592f63f3f3bb9a2918b",
+    "trainer": "3fc49b99a210c7c600cea1caceba02e86b0aaafb9a81347c328c103863d23074"
+  },
+  "78B": {
+    "split": {
+      "train": [
+        "16A",
+        "16B"
+      ],
+      "validation": [
+        "56"
+      ],
+      "blind": [
+        "78B"
+      ]
+    },
+    "config": 0,
+    "options": [
+      {
+        "gate": false,
+        "weight_decay": 0.005
+      },
+      {
+        "gate": true,
+        "weight_decay": 0.001
+      }
+    ],
+    "criteria": [
+      1.9320616698271107,
+      2.0233639014923392
+    ],
+    "dev": {
+      "16A": "f22cc08184a3e3d8295888ce9088e15427af192b42adaeeb62033fab07f1acd6",
+      "16B": "dbe9ad4207e08b27708993bda89227cc3b6ac1e81173d96084d3d70cda619b7b",
+      "56": "0a7ba1b59ba371749b1fe6f745f0356cbee0da06d8d616fcb8b17ac48b498fc6"
+    },
+    "choice": "517c203d0c6a7d1c75be8d0720ea04c12d2bf540ac2b72d910cc82e126c61297",
+    "neural": "cea77673f1d3f13ef5a00c8ca2788dc666b73bedfa3510c05677213a0dc440ed",
+    "code": "beb35da68160868279c27a8868d4ba0edef498f1c9d55592f63f3f3bb9a2918b",
+    "trainer": "3fc49b99a210c7c600cea1caceba02e86b0aaafb9a81347c328c103863d23074"
+  }
+}

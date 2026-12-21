@@ -1,0 +1,123 @@
+{
+  "test": "well2",
+  "split": {
+    "wells": {
+      "train": [
+        "well1_train"
+      ],
+      "validation": [
+        "well1_val"
+      ],
+      "blind": [
+        "well2"
+      ]
+    },
+    "overlap_count": 0
+  },
+  "features": [
+    "wob_kn",
+    "rpm",
+    "footage_m",
+    "depth_m",
+    "diff_mpa",
+    "torque_knm",
+    "hook_kn",
+    "spp_mpa"
+  ],
+  "dev": {
+    "well1_train": "a30f0161de38c6b52d21175568cbfe54f00dd518c0d6f405df8f13b9ac86499d",
+    "well1_val": "a821debb90eaf80c99c4ec6b77000041703a8706cbf35e1d235e1ee03d7f3b1d"
+  },
+  "config": 0,
+  "configs": [
+    {
+      "gate": false,
+      "weight_decay": 0.005
+    },
+    {
+      "gate": true,
+      "weight_decay": 0.001
+    }
+  ],
+  "trial": [
+    {
+      "model": "PhysDrill-v3",
+      "seed": 17,
+      "config": 0,
+      "file": "PhysDrill-v3-17-0.pt",
+      "train_s": 3.762603287003003,
+      "best_epoch": 14,
+      "validation": {
+        "mae_mph": 7.614333889828829,
+        "rmse_mph": 9.015106359851053,
+        "mre_pct": 17.75416742848723,
+        "r2": 0.5347958017111634,
+        "negative_rop_pct": 0.0,
+        "positive_rop_pct": 100.0,
+        "monotonic_any_pct": 0.0,
+        "monotonic_wob_pct": 0.0,
+        "monotonic_rpm_pct": 0.0,
+        "monotonic_footage_pct": 0.0,
+        "mean_prediction_mph": 57.554270261503675,
+        "bias_mph": 2.447061311826801,
+        "neg_signed_slope_min": 0.00027083439636044204
+      },
+      "sha256": "9364309b738742624e20b4e386e2294dfed52f2d2fcd076962f001845bfb430d",
+      "code": "beb35da68160868279c27a8868d4ba0edef498f1c9d55592f63f3f3bb9a2918b"
+    },
+    {
+      "model": "PhysDrill-v3",
+      "seed": 17,
+      "config": 1,
+      "file": "PhysDrill-v3-17-1.pt",
+      "train_s": 2.891047856071964,
+      "best_epoch": 14,
+      "validation": {
+        "mae_mph": 7.652410479079488,
+        "rmse_mph": 9.04535846369628,
+        "mre_pct": 17.75196567632934,
+        "r2": 0.5316683801802518,
+        "negative_rop_pct": 0.0,
+        "positive_rop_pct": 100.0,
+        "monotonic_any_pct": 0.0,
+        "monotonic_wob_pct": 0.0,
+        "monotonic_rpm_pct": 0.0,
+        "monotonic_footage_pct": 0.0,
+        "mean_prediction_mph": 57.56741457811114,
+        "bias_mph": 2.460205628434268,
+        "neg_signed_slope_min": 0.0002667068620212376
+      },
+      "sha256": "0c2842ef572ec5ade4f87e33301de4681175270574883cd668fca75990fd0fdd",
+      "code": "beb35da68160868279c27a8868d4ba0edef498f1c9d55592f63f3f3bb9a2918b"
+    }
+  ],
+  "criteria": [
+    2.1183719841860325,
+    2.1272867141182035
+  ],
+  "normalization": [
+    [
+      86.17152404785156,
+      57.717533111572266,
+      953.979248046875,
+      2928.778564453125,
+      3.4132392406463623,
+      14.169548034667969,
+      586.5615844726562,
+      21.382280349731445
+    ],
+    [
+      26.657302856445312,
+      21.196046829223633,
+      549.682861328125,
+      549.682861328125,
+      1.0018439292907715,
+      4.220883369445801,
+      30.992679595947266,
+      2.1131906509399414
+    ],
+    43.68061065673828
+  ],
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch": "2.14.1+cu130"
+}

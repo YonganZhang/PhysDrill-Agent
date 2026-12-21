@@ -1,0 +1,80 @@
+{
+  "choice": "986d6314f2f7a69a900dec4058f053b1d5c54030e651f58a6bce438048b456b4",
+  "runs": [
+    {
+      "model": "PhysDrill-v3",
+      "seed": 17,
+      "config": 0,
+      "file": "PhysDrill-v3-17-0.pt",
+      "train_s": 3.762603287003003,
+      "best_epoch": 14,
+      "validation": {
+        "mae_mph": 7.614333889828829,
+        "rmse_mph": 9.015106359851053,
+        "mre_pct": 17.75416742848723,
+        "r2": 0.5347958017111634,
+        "negative_rop_pct": 0.0,
+        "positive_rop_pct": 100.0,
+        "monotonic_any_pct": 0.0,
+        "monotonic_wob_pct": 0.0,
+        "monotonic_rpm_pct": 0.0,
+        "monotonic_footage_pct": 0.0,
+        "mean_prediction_mph": 57.554270261503675,
+        "bias_mph": 2.447061311826801,
+        "neg_signed_slope_min": 0.00027083439636044204
+      },
+      "sha256": "9364309b738742624e20b4e386e2294dfed52f2d2fcd076962f001845bfb430d",
+      "code": "beb35da68160868279c27a8868d4ba0edef498f1c9d55592f63f3f3bb9a2918b"
+    },
+    {
+      "model": "PhysDrill-v3",
+      "seed": 41,
+      "config": 0,
+      "file": "PhysDrill-v3-41-0.pt",
+      "train_s": 2.782201163005084,
+      "best_epoch": 11,
+      "validation": {
+        "mae_mph": 8.401572759993876,
+        "rmse_mph": 10.003022774952553,
+        "mre_pct": 20.509264813248006,
+        "r2": 0.4272508796143234,
+        "negative_rop_pct": 0.0,
+        "positive_rop_pct": 100.0,
+        "monotonic_any_pct": 0.0,
+        "monotonic_wob_pct": 0.0,
+        "monotonic_rpm_pct": 0.0,
+        "monotonic_footage_pct": 0.0,
+        "mean_prediction_mph": 58.8134114236724,
+        "bias_mph": 3.7062024739955266,
+        "neg_signed_slope_min": 0.00018465160974301398
+      },
+      "sha256": "ff0deec5e5560bc8862c6031ff16000349c56d4ce0383be9c38eb207e8cf2c8a",
+      "code": "beb35da68160868279c27a8868d4ba0edef498f1c9d55592f63f3f3bb9a2918b"
+    },
+    {
+      "model": "PhysDrill-v3",
+      "seed": 73,
+      "config": 0,
+      "file": "PhysDrill-v3-73-0.pt",
+      "train_s": 2.586401964072138,
+      "best_epoch": 15,
+      "validation": {
+        "mae_mph": 7.788138427579669,
+        "rmse_mph": 9.297949999977225,
+        "mre_pct": 18.67886043428178,
+        "r2": 0.5051468621003269,
+        "negative_rop_pct": 0.0,
+        "positive_rop_pct": 100.0,
+        "monotonic_any_pct": 0.0,
+        "monotonic_wob_pct": 0.0,
+        "monotonic_rpm_pct": 0.0,
+        "monotonic_footage_pct": 0.0,
+        "mean_prediction_mph": 58.419462245261506,
+        "bias_mph": 3.3122532955846338,
+        "neg_signed_slope_min": 0.00017435224435757846
+      },
+      "sha256": "07f6b1a48d45669ef3aee5bf1ceccf692944df192a9df0402ee1fd79f8d96955",
+      "code": "beb35da68160868279c27a8868d4ba0edef498f1c9d55592f63f3f3bb9a2918b"
+    }
+  ]
+}
