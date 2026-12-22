@@ -9,7 +9,7 @@
 [![Python 3.10](https://img.shields.io/badge/Python-3.10-3776ab?style=for-the-badge&logo=python&logoColor=white)](requirements.txt)
 [![Checkpoints](https://img.shields.io/badge/Frozen%20Models-18%20PhysDrill--v3-6f42c1?style=for-the-badge)](checkpoints/v3_nonlinear)
 
-*Yongan Zhang, An Gong, Zhiling Guo\*, Yuntian Chen\*, Jinyue Yan\**  
+*Yongan Zhang, An Gong, Yizheng Li\*, Youzhuang Sun\*, Yuntian Chen\**  
 The Hong Kong Polytechnic University · China University of Petroleum (East China) · Eastern Institute of Technology, Ningbo
 
 </div>
@@ -98,7 +98,7 @@ If you find this benchmark or codebase useful, please cite:
 ```bibtex
 @article{zhang2026physdrill,
   title   = {Physics-structured monotonic deep learning for cross-well rate-of-penetration prediction and safety-constrained drilling parameter optimization},
-  author  = {Zhang, Yongan and Gong, An and Guo, Zhiling and Chen, Yuntian and Yan, Jinyue},
+  author  = {Zhang, Yongan and Gong, An and Li, Yizheng and Sun, Youzhuang and Chen, Yuntian},
   journal = {Geoenergy Science and Engineering},
   year    = {2026},
   note    = {Submitted}
